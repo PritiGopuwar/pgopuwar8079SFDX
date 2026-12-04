@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Pg New PermSet with Principal</label>
+    <hasActivationRequired>false</hasActivationRequired>
     <externalCredentialPrincipalAccesses>
         <enabled>true</enabled>
         <externalCredentialPrincipal>PG_Ext_Cred_01-Principle01</externalCredentialPrincipal>
@@ -8,6 +10,4 @@
         <enabled>true</enabled>
         <externalCredentialPrincipal>PG_Ext_Cred_02-Principle02</externalCredentialPrincipal>
     </externalCredentialPrincipalAccesses>
-    <hasActivationRequired>false</hasActivationRequired>
-    <label>Pg New PermSet with Principal</label>
 </PermissionSet>
