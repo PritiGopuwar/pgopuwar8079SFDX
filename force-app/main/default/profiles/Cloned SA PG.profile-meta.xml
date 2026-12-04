@@ -5,6 +5,10 @@
         <agentName>PG_Test_Agent_01</agentName>
         <enabled>true</enabled>
     </agentAccesses>
+    <agentAccesses>
+        <agentName>Priti_Agent_from_studio</agentName>
+        <enabled>true</enabled>
+    </agentAccesses>
     <custom>true</custom>
     <description n1:nil="true" />
     <loginHours n1:nil="true" />
