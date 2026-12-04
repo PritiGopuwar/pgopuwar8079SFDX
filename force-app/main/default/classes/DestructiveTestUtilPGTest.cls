@@ -4,4 +4,5 @@ private class DestructiveTestUtilPGTest {
     static void testGreet() {
         System.assertEquals('Hello, Copado', DestructiveTestUtilPG.greet('Copado'));
     }
+    
 }
