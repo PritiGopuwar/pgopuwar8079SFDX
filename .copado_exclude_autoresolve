@@ -1,2 +1,4 @@
-# Never auto-resolve permission set conflicts
-**/permissionsets/*.permissionset-meta.xml
+**/*
+!**/*/
+!**/permissionsets/**
+!**/profiles/**
